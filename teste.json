@@ -1,0 +1,13 @@
+[
+  {
+    "nome": "Marcos",
+    "idade": 17,
+    "esta_trabalhando": true,
+    "detalhes_profissao": {
+      "profissao": "Progamador",
+      "emprese": "Coca cola"
+    },
+    "hobbies": ["Jogar futebol", "assitir filmes", "promagar"]
+  }
+]
+  
